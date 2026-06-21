@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Furqan Raza | Professional Graphic Designer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* HERO SECTION - BARA WALA */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 120px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+        .hero h1 {
+            font-size: 70px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+        }
+        .hero p {
+            font-size: 24px;
+            color: #f0f0f0;
+            margin-bottom: 30px;
+        }
+        .hero .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 18px;
+            margin: 5px;
+            backdrop-filter: blur(10px);
+        }
+        .btn-main {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 20px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;
+            margin-top: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        .btn-main:hover {
+            transform: scale(1.05);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 45px;
+            margin-bottom: 50px;
+            color: #667eea;
+            font-weight: 800;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #1e293b;
+            border-radius: 30px;
+            padding: 60px;
+            margin: 60px 20px;
+        }
+        .about p {
+            font-size: 20px;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .service-box {
+            background: #1e293b;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid #334155;
+            transition: all 0.3s;
+        }
+        .service-box:hover {
+            border-color: #667eea;
+            transform: translateY(-10px);
+        }
+        .service-box h3 {
+            font-size: 26px;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .service-box p {
+            font-size: 17px;
+            color: #94a3b8;
+        }
+
+        /* PORTFOLIO - 2 BARI PHOTOS */
+        .portfolio {
+            background: #1e293b;
+            padding: 80px 20px;
+            border-radius: 30px;
+            margin: 60px 20px;
+        }
+        .images-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .images-grid img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid #667eea;
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+        }
+
+        /* CONTACT - BARA WALA */
+        .contact {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+        }
+        .contact h2 {
+            font-size: 50px;
+            color: white;
+            margin-bottom: 20px;
+        }
+        .contact p {
+            font-size: 22px;
+            margin-bottom: 40px;
+        }
+        .phone-big {
+            font-size: 60px;
+            font-weight: 900;
+            margin: 40px 0;
+            color: white;
+        }
+        .phone-big a {
+            color: white;
+            text-decoration: none;
+        }
+        .btn-call {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 25px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 24px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            font-size: 16px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 40px; }
+            .services { grid-template-columns: 1fr; }
+            .images-grid { grid-template-columns: 1fr; }
+            .phone-big { font-size: 40px; }
+            .about { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO - BARA HEADER -->
+    <div class="hero">
+        <h1>Muhammad Furqan Raza</h1>
+        <p>Professional Graphic Designer & Brand Expert</p>
+        <div>
+            <span class="badge">Logo Design</span>
+            <span class="badge">Posters</span>
+            <span class="badge">Social Media</span>
+            <span class="badge">Brand Identity</span>
+        </div>
+        <a href="#contact" class="btn-main">Hire Me Now</a>
+    </div>
+
+    <!-- ABOUT -->
+    <section>
+        <div class="container">
+            <div class="about">
+                <h2 class="section-title">About Me</h2>
+                <p>
+                    Main 3+ saal se professional graphic designing kar raha hun. 
+                    Har brand ko unique aur eye-catching design deta hun. 
+                    Fast delivery, unlimited revisions aur 100% customer satisfaction meri guarantee hai.
+                    Multan se kaam karta hun lekin clients pure Pakistan aur abroad se hain.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services">
+                <div class="service-box">
+                    <h3>Logo Design</h3>
+                    <p>Unique aur memorable logos jo aapke brand ki pehchan banain</p>
+                </div>
+                <div class="service-box">
+                    <h3>Social Media Posts</h3>
+                    <p>Instagram, Facebook ke liye attractive posts aur banners</p>
+                </div>
+                <div class="service-box">
+                    <h3>Print Designs</h3>
+                    <p>Flyers, Brochures, Business Cards aur sab kuch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section>
+        <div class="container">
+            <div class="portfolio">
+                <h2 class="section-title">My Best Work</h2>
+                <div class="images-grid">
+                    <img src="photo1.jpg" alt="Design Sample 1">
+                    <img src="photo2.jpg" alt="Design Sample 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <div class="contact" id="contact">
+        <h2>Let's Work Together</h2>
+        <p>Apne project ke liye abhi rabta karein</p>
+        <div class="phone-big">
+            <a href="tel:03006391166">0300-6391166</a>
+        </div>
+        <a href="tel:03006391166" class="btn-call">📞 Call Now</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Muhammad Furqan Raza | All Rights Reserved | Multan, Pakistan
+    </footer>
+
+</body>
+</html>
